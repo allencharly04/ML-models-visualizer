@@ -1,4 +1,4 @@
-# Agent 12 — Model Visualizer
+# Model Visualizer
 
 > Drop in any Python file containing a PyTorch, Keras, or XGBoost model. Get an interactive architecture diagram inspired by [TensorFlow Playground](https://playground.tensorflow.org).
 
